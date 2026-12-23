@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 170" font-family="Segoe UI, Helvetica, Arial, sans-serif">
+  <defs><marker id="a" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="7" markerHeight="7" orient="auto"><path d="M1 1l8 4-8 4z" fill="#3B4B4E"/></marker></defs>
+  <rect width="1000" height="170" rx="18" fill="#F7F5EF"/>
+  <g stroke="#3B4B4E" stroke-width="2" marker-end="url(#a)">
+    <path d="M188 85h26"/><path d="M386 85h26"/><path d="M584 85h26"/><path d="M782 85h26"/>
+  </g>
+  <g text-anchor="middle">
+    <rect x="22" y="40" width="166" height="90" rx="14" fill="#D4EBD8"/>
+    <text x="105" y="76" font-size="17" font-weight="700" fill="#22302F">1 · Enroll</text>
+    <text x="105" y="98" font-size="13" fill="#4A5856">10 varied face samples</text>
+    <text x="105" y="116" font-size="13" fill="#4A5856">+ flip / dark / bright</text>
+
+    <rect x="214" y="40" width="172" height="90" rx="14" fill="#FFFFFF"/>
+    <text x="300" y="76" font-size="17" font-weight="700" fill="#22302F">2 · Detect</text>
+    <text x="300" y="98" font-size="13" fill="#4A5856">YuNet finds and aligns</text>
+    <text x="300" y="116" font-size="13" fill="#4A5856">each face in the frame</text>
+
+    <rect x="412" y="40" width="172" height="90" rx="14" fill="#FFFFFF"/>
+    <text x="498" y="76" font-size="17" font-weight="700" fill="#22302F">3 · Recognize</text>
+    <text x="498" y="98" font-size="13" fill="#4A5856">SFace 128-d embedding</text>
+    <text x="498" y="116" font-size="13" fill="#4A5856">cosine match + margin</text>
+
+    <rect x="610" y="40" width="172" height="90" rx="14" fill="#F6E7C0"/>
+    <text x="696" y="76" font-size="17" font-weight="700" fill="#22302F">4 · Log</text>
+    <text x="696" y="98" font-size="13" fill="#4A5856">name + timestamp</text>
+    <text x="696" y="116" font-size="13" fill="#4A5856">once per day (SQLite)</text>
+
+    <rect x="808" y="40" width="170" height="90" rx="14" fill="#3B4B4E"/>
+    <text x="893" y="76" font-size="17" font-weight="700" fill="#FFFFFF">5 · Dashboard</text>
+    <text x="893" y="98" font-size="13" fill="#D9E1DE">live board, history,</text>
+    <text x="893" y="116" font-size="13" fill="#D9E1DE">CSV export</text>
+  </g>
+</svg>
